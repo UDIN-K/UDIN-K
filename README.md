@@ -1,112 +1,73 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=00F0FF,7000FF&height=250&section=header&text=UDIN-K&fontSize=80&fontAlignY=35&desc=Lead%20System%20Architect%20%E2%80%A2%20Fullstack%20Engineer%20%E2%80%A2%20Roblox%20Dev&descAlignY=55&descAlign=50" alt="Header" />
+
+<img src="assets/banner.svg" alt="UDIN-K: fullstack engineer, system migration, Roblox dev" width="100%">
+
+<br>
+
+<a href="https://udin-k.github.io"><img src="https://img.shields.io/badge/portfolio-visit-00F0FF?style=flat-square&amp;labelColor=0d1117" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/muhammad-syafri-syamsudin-syah-482029403/"><img src="https://img.shields.io/badge/linkedin-connect-00F0FF?style=flat-square&amp;labelColor=0d1117" alt="LinkedIn"></a>
+<a href="mailto:safrisam.id09@gmail.com"><img src="https://img.shields.io/badge/email-say_hi-00F0FF?style=flat-square&amp;labelColor=0d1117" alt="Email"></a>
+<a href="https://discord.gg/xyu404"><img src="https://img.shields.io/badge/discord-join_server-00F0FF?style=flat-square&amp;labelColor=0d1117" alt="Discord"></a>
+<!--
+YouTube: the old link had spaces in the handle (@UDIN PAKE K), which can't be a valid handle.
+Put the real handle below, then remove the comment markers.
+<a href="https://youtube.com/@YOUR_HANDLE"><img src="https://img.shields.io/badge/youtube-subscribe-00F0FF?style=flat-square&amp;labelColor=0d1117" alt="YouTube"></a>
+-->
+
 </div>
 
-<div align="center">
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=System+Migration+Specialist;Architecting+Scalable+Microservices;Building+Next-Gen+Roblox+Games+(Luau);Fullstack:+Laravel+%7C+React+%7C+Flutter;Btw,+I+use+Arch+Linux+🐧" alt="Typing SVG" />
-</a>
-</div>
+## `~/about`
 
-<br/>
+I'm Syafri, better known as **UDIN-K**. I take messy, monolithic native codebases and turn them into clean REST APIs with modern frontends on top. The rest of my time goes into building Roblox games in Luau.
 
-<div align="center">
-<a href="https://udink.me" target="_blank">
-<img src="https://img.shields.io/badge/Portfolio-udink.me-00F0FF?style=for-the-badge&logo=Web&logoColor=black" />
-</a>
-<a href="https://www.linkedin.com/in/muhammad-syafri-syamsudin-syah-482029403/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:safrisam.id09@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://discord.gg/xyu404">
-<img src="https://img.shields.io/badge/Discord-Join_Server-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-</a>
-<a href="https://youtube.com/@UDIN PAKE K">
-<img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-</a>
-</div>
+```text
+now      building Si-LATORJANA and shipping Roblox games in Luau
+daily    Laravel, React, Flutter, Luau
+os       Arch Linux. Custom workflow, zero bloat. btw.
+aiming   seamless APIs and immersive game experiences
+```
 
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=UDIN-K&label=PROFILE+VIEWS&color=7000FF&style=for-the-badge" alt="visitor count" />
-</div>
+## `~/what-i-do`
 
-<br/>
-<hr style="border: 1px solid #7000FF; border-radius: 5px;">
-<br/>
+<img src="assets/migration.svg" alt="A tangled legacy monolith is decoupled into a clean REST API that serves React and Flutter clients" width="100%">
 
-<table align="center" style="border: none; background-color: transparent;">
-<tr>
-<td width="60%">
-<h2>⚡ About Me</h2>
-<p>Hi, I'm <b>Syafri</b> (aka UDIN-K). I specialize in breaking down messy, monolithic native codebases and transforming them into clean, decoupled, and highly scalable architectures (REST APIs + Modern Frontends).</p>
-<ul>
-<li>🛠️ <b>Current Focus:</b> Developing <b>Si-LATORJANA</b> & engineering high-performance <b>Roblox Games</b>.</li>
-<li>💡 <b>Tech Stack:</b> Laravel, React, Flutter, and Luau.</li>
-<li>🐧 <b>Environment:</b> 100% Arch Linux. Custom workflows, zero bloat.</li>
-<li>🎯 <b>Goal:</b> Building seamless APIs and immersive game experiences.</li>
-</ul>
-</td>
-<td width="40%" align="center">
-<img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="250" style="border-radius: 10px;" />
-</td>
-</tr>
-</table>
+My usual move: pull the logic out of the monolith, put a clean REST API in front of it, and let the web and mobile clients talk to that.
 
-<br/>
-<hr style="border: 1px solid #7000FF; border-radius: 5px;">
-<br/>
+## `~/stack`
 
-<h2 align="center">🔥 Tech Arsenal</h2>
-<br/>
-<div align="center">
-<h4>🌐 Frontend & Mobile</h4>
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,svelte,tailwind,bootstrap,flutter,ts,js&theme=dark" />
+<img src="https://skillicons.dev/icons?i=laravel,php,react,ts,flutter,lua,mysql,postgres,docker,arch&amp;theme=dark" alt="Laravel, PHP, React, TypeScript, Flutter, Lua, MySQL, PostgreSQL, Docker, Arch Linux">
 
-<br/><br/>
-<h4>⚙️ Backend & Database</h4>
-<img src="https://skillicons.dev/icons?i=laravel,php,nodejs,express,py,java,mysql,postgres,mongodb,firebase&theme=dark" />
+<details>
+<summary><code>ls -R ~/stack</code> for the full list</summary>
 
-<br/><br/>
-<h4>🎮 Game Dev & Low Level</h4>
-<img src="https://skillicons.dev/icons?i=lua,cpp,cs,blender&theme=dark" />
-<br/>
-<img src="https://img.shields.io/badge/Roblox_Studio-000000?style=for-the-badge&logo=roblox&logoColor=white" style="margin-top: 10px;" />
+```text
+~/stack
+├── frontend/  react, next.js, vue, svelte, tailwind, bootstrap, ts/js
+├── mobile/    flutter
+├── backend/   laravel, php, node/express, python, java
+├── data/      mysql, postgres, mongodb, firebase
+├── games/     luau (roblox studio), c++, c#, blender
+└── ops/       arch, bash, docker, nginx, git, vite, npm, yarn, postman
+```
 
-<br/><br/>
-<h4>🐧 DevOps, Tools & Package Managers</h4>
-<img src="https://skillicons.dev/icons?i=linux,arch,bash,npm,yarn,vite,docker,postman,nginx,git&theme=dark" />
-</div>
+</details>
 
-<br/>
-<hr style="border: 1px solid #7000FF; border-radius: 5px;">
-<br/>
+## `~/projects`
 
-<h2 align="center">🚀 Featured Projects</h2>
-<div align="center">
-<a href="https://github.com/UDIN-COY/SILATORJANA">
-<img src="https://github-readme-stats-eight-theta.vercel.app/api/pin?username=UDIN-COY&repo=SILATORJANA&theme=tokyonight&show_icons=true&border_radius=10" alt="SILATORJANA" />
-</a>
-<a href="https://github.com/UDIN-K/KOMA">
-<img src="https://github-readme-stats-eight-theta.vercel.app/api/pin?username=UDIN-K&repo=KOMA&theme=tokyonight&show_icons=true&border_radius=10" alt="KOMA" />
-</a>
-</div>
+<a href="https://github.com/UDIN-COY/SILATORJANA"><img src="https://github-readme-stats-eight-theta.vercel.app/api/pin?username=UDIN-COY&amp;repo=SILATORJANA&amp;bg_color=0d1117&amp;title_color=00F0FF&amp;text_color=c9d1d9&amp;icon_color=7000FF&amp;border_color=30363d&amp;border_radius=12" alt="SILATORJANA"></a>
+<a href="https://github.com/UDIN-K/KOMA"><img src="https://github-readme-stats-eight-theta.vercel.app/api/pin?username=UDIN-K&amp;repo=KOMA&amp;bg_color=0d1117&amp;title_color=00F0FF&amp;text_color=c9d1d9&amp;icon_color=7000FF&amp;border_color=30363d&amp;border_radius=12" alt="KOMA"></a>
 
-<br/>
-<br/>
+## `~/activity`
 
-<h2 align="center">📈 GitHub Analytics</h2>
-<div align="center">
-<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=UDIN-K&show_icons=true&theme=tokyonight&rank_icon=github&border_radius=10" alt="Github Stats" />
-<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=UDIN-K&layout=compact&theme=tokyonight&border_radius=10" alt="Top Languages" />
-</div>
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=UDIN-K&amp;show_icons=true&amp;rank_icon=github&amp;bg_color=0d1117&amp;title_color=00F0FF&amp;text_color=c9d1d9&amp;icon_color=7000FF&amp;ring_color=00F0FF&amp;border_color=30363d&amp;border_radius=12" alt="GitHub stats">
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=UDIN-K&amp;layout=compact&amp;bg_color=0d1117&amp;title_color=00F0FF&amp;text_color=c9d1d9&amp;border_color=30363d&amp;border_radius=12" alt="Top languages">
 
-<div align="center">
-<br/>
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/UDIN-K/UDIN-K/output/github-contribution-grid-snake-dark.svg" />
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UDIN-K/UDIN-K/output/github-contribution-grid-snake.svg" />
-<img alt="github-snake" src="https://raw.githubusercontent.com/UDIN-K/UDIN-K/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/UDIN-K/UDIN-K/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UDIN-K/UDIN-K/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution graph snake" src="https://raw.githubusercontent.com/UDIN-K/UDIN-K/output/github-contribution-grid-snake.svg" />
 </picture>
-</div>
+
+---
+
+<p align="center">Got a legacy codebase that needs untangling? <a href="mailto:safrisam.id09@gmail.com">Say hi</a>.</p>
